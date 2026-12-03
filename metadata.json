@@ -1,0 +1,6 @@
+{
+  "name": "Module 15 Express Backend",
+  "description": "Full Express MVC backend architecture with models, controllers, routes, JWT authentication middleware, and an interactive API explorer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
